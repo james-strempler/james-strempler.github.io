@@ -1,6 +1,6 @@
 # Personal website
 
-The source files for my personal website, hosted with GitHub Pages.
+Personal website source files:
 
 | To change | Edit |
 | --- | --- |
@@ -9,5 +9,3 @@ The source files for my personal website, hosted with GitHub Pages.
 | Research page | `research.md` |
 | CV page | `cv.md` |
 | Colors and fonts | `assets/style.css` |
-
-Saving a change to any of these files updates the site, usually within a few minutes.
