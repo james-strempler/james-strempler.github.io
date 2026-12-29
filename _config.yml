@@ -1,0 +1,20 @@
+# Your details. Change them here and every page updates.
+# Keep the quotation marks. Leave a value as "" to hide it.
+title: "James Strempler"
+tagline: "Economics student, ISET, Tbilisi"
+email: "james.strempler@iset.ge"
+github_username: "james-strempler"
+linkedin_url: "https://www.linkedin.com/in/james-strempler"
+
+# To add a photo: upload photo.jpg to the assets folder, then write "assets/photo.jpg"
+photo: ""
+
+# To add a PDF of your CV: upload cv.pdf to the assets folder, then write "assets/cv.pdf"
+cv_pdf: ""
+
+# Site settings. You can leave these alone.
+lang: en
+exclude: [README.md]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
