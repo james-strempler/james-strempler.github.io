@@ -18,7 +18,7 @@
     <nav aria-label="Main">
       <a href="index.html"{% if page.title == "About" %} aria-current="page"{% endif %}>About</a>
       <a href="research.html"{% if page.title == "Research" %} aria-current="page"{% endif %}>Research</a>
-      <a href="cv.html"{% if page.title == "CV" %} aria-current="page"{% endif %}>CV</a>
+      {% if site.cv_pdf != "" %}<a href="{{ site.cv_pdf }}">CV (PDF)</a>{% endif %}
     </nav>
   </div>
 </header>

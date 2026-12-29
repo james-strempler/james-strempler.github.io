@@ -9,8 +9,8 @@ linkedin_url: "https://www.linkedin.com/in/james-strempler"
 # To add a photo: upload photo.jpg to the assets folder, then write "assets/photo.jpg"
 photo: ""
 
-# To add a PDF of your CV: upload cv.pdf to the assets folder, then write "assets/cv.pdf"
-cv_pdf: ""
+# Your CV. To update it, upload a new PDF with the same file name to the assets folder.
+cv_pdf: "assets/James_Strempler_CV.pdf"
 
 # Site settings. You can leave these alone.
 lang: en
